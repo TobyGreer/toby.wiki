@@ -1,0 +1,17 @@
+1. 安装 lib-flexible postcss-px2rem postcss  postcss-loader
+2.webpack.base.conf.js以下配置
+const webpack = require('webpack')
+* module添加
+plugins: [
+    new webpack.LoaderOptionsPlugin({
+      vue: {
+        postcss: [require('postcss-px2rem')({remUnit: 37.5, propWhiteList: []})]
+      },
+    })
+  ],
+* rules添加
+{
+        test: /\.(css|less|scss)(\?.*)?$/,
+        loader: 'style-loader!css-loader!postcss-loader'
+}
+3.main.js import 'lib-flexible/flexible'

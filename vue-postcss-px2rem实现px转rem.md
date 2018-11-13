@@ -1,5 +1,5 @@
-1. 安装 lib-flexible postcss-px2rem postcss  postcss-loader
-2.webpack.base.conf.js以下配置
+1. 1. 安装 lib-flexible postcss-px2rem postcss  postcss-loader
+1. 2.webpack.base.conf.js以下配置
 const webpack = require('webpack')
 * module添加
 plugins: [
